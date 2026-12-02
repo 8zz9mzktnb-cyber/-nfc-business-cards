@@ -1,6 +1,8 @@
 import ipaddress, os, re, socket, sqlite3, unicodedata
 from urllib.parse import urljoin, urlparse
 import requests
+from dotenv import load_dotenv
+load_dotenv()
 from bs4 import BeautifulSoup
 from flask import Flask, abort, flash, redirect, render_template, request, session, url_for
 app=Flask(__name__); app.secret_key=os.environ.get("SECRET_KEY","dev-only-change-me")
